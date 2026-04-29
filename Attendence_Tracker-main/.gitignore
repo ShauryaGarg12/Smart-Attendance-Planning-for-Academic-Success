@@ -1,0 +1,9 @@
+# IntelliJ specific files
+.idea/
+*.iml
+
+# Maven compiled output
+target/
+
+# Local database/storage files
+attendance_data.txt
